@@ -88,6 +88,7 @@ export function Settings() {
             </div>
           </div>
         </Card>
+        <p className="help" style={{ textAlign: 'center', marginTop: 16 }}><a href="https://evergences.com/" style={{ color: 'inherit', textDecoration: 'underline' }}>evergences</a></p>
       </div>
     </div>
   );
