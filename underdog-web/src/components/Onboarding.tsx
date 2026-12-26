@@ -65,6 +65,7 @@ export function Onboarding() {
           Enter the feed
           <IoArrowForwardOutline size={18} />
         </button>
+        <p className="lede" style={{ textAlign: 'center', marginTop: 16 }}><a href="https://evergences.com/" style={{ color: 'inherit', textDecoration: 'underline' }}>Discover emerging technology at evergences</a></p>
       </div>
     </div>
   );
